@@ -1,4 +1,4 @@
-# K&R Consulting website
+# K&R Business Advisors website
 
 Draft bilingual (English/Spanish) site. Everything is in `index.html`; open it in a browser to view it.
 
