@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K&amp;R Consulting</title>
+<meta name="claude:search" content="Draft website for K&amp;R Consulting, a business consulting firm offering team building and hiring, and government contract bidding help. Five views (home, services, how it works, about, contact) with an English and Spanish switch. Formal navy and white look with a gold accent and an illustrated city hall.">
+<meta name="description" content="Business consulting for small companies: team building, hiring and government contracts. Se habla español.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Libre+Franklin:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1524);--ink:light-dark(#14213a,#e9eef6);--soft:light-dark(#4a566c,#aebace);--rule:light-dark(#d5dae3,#2b3a52);--tint:light-dark(#f3f1ea,#122036);--navy:#13274b;--gold:#d9b25a;--link:light-dark(#13274b,#e6c678)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08}h2{font-size:clamp(26px,3.2vw,36px)}h3{font-size:21px}
+p{margin:0;max-width:62ch}ul,ol{margin:0;padding:0;list-style:none}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.band{padding:clamp(44px,6vw,80px) max(5vw,16px)}
+.in{max-width:1160px;margin:auto}
+.draft{background:var(--gold);color:#14213a;font-size:14px;text-align:center;padding:7px 16px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;padding:12px max(5vw,16px);border-bottom:1px solid var(--rule)}
+.logo{font:400 22px/1.2 "Libre Caslon Text",Georgia,serif;color:var(--ink);text-decoration:none;margin-right:auto;padding:8px 0}
+nav{display:flex;flex-wrap:wrap;gap:0 24px}
+nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15.5px;display:flex;align-items:center;min-height:44px;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--gold)}
+.lang{font:600 15px "Libre Franklin",Arial,sans-serif;background:none;color:var(--ink);border:1px solid var(--ink);min-height:44px;padding:0 16px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;background:var(--gold);color:#14213a;font:600 16px "Libre Franklin",Arial,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#e8c676}
+.navy{background:var(--navy);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:min(560px,74vh)}
+.hero>div{align-self:center;display:grid;gap:22px;justify-items:start;padding:44px 40px 44px max(5vw,16px,calc((100vw - 1160px)/2))}
+.hero h1{white-space:pre-line}.hero p{font-size:19px;color:#dbe3f0}
+.hero svg{width:100%;height:100%;display:block}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px)}
+.stackv{display:grid;gap:16px;align-content:start;justify-items:start}
+.soft{color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.facts b{display:block;font:400 30px/1.2 "Libre Caslon Text",Georgia,serif;margin-bottom:8px;color:var(--gold)}
+.facts span{color:#dbe3f0}
+.lines{width:100%}.lines li{border-top:1px solid var(--rule);padding:13px 0}
+.lines b{display:block}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:36px}
+.steps li{border-top:4px solid var(--navy);padding:20px 28px 0 0;display:grid;gap:8px;align-content:start}
+.steps li:last-child{border-color:var(--gold)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .steps li:not(:last-child){border-color:#5672a6}}
+:root[data-theme=dark] .steps li:not(:last-child){border-color:#5672a6}
+.tint{background:var(--tint)}
+.photo{background:var(--navy);color:#fff;aspect-ratio:4/5;width:100%;max-width:380px;display:grid;place-content:center;text-align:center;gap:10px}
+.photo b{font:400 60px/1 "Libre Caslon Text",Georgia,serif;color:var(--gold)}
+.bio{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+form{display:grid;gap:16px;width:100%}label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px "Libre Franklin",Arial,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--soft);min-height:46px;padding:10px 12px;width:100%;border-radius:0}
+form .btn{justify-self:start}#note{font-weight:600}
+footer{background:#0b1a35;color:#c7d1e2;font-size:14.5px;padding:32px max(5vw,16px)}
+footer .in{display:grid;gap:10px}footer b{color:#fff;font:400 20px "Libre Caslon Text",Georgia,serif}footer p{max-width:85ch}
+@media(max-width:760px){.hero,.two,.facts,.bio,.steps{grid-template-columns:minmax(0,1fr)}.hero>div{padding:40px 16px 32px}.hero svg{height:290px}.steps{gap:28px}nav{order:3;width:100%;gap:0 20px}nav a{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="draft" data-es="Borrador: faltan la foto, el teléfono, el correo y el enlace para citas.">Draft: photo, phone, email and booking link still to be added.</div>
+<header>
+  <a class="logo" href="#home">K&amp;R Consulting</a>
+  <nav aria-label="Main">
+    <a href="#home" data-es="Inicio">Home</a>
+    <a href="#services" data-es="Servicios">Services</a>
+    <a href="#process" data-es="Cómo trabajamos">How it works</a>
+    <a href="#about" data-es="Nosotros">About</a>
+    <a href="#contact" data-es="Contacto">Contact</a>
+  </nav>
+  <button class="lang" id="lang" type="button" lang="es">Español</button>
+</header>
+
+<main>
+<section id="p-home">
+  <div class="hero navy">
+    <div>
+      <h1 data-es="Forme un equipo más fuerte.&#10;Gane contratos más grandes.">Build a stronger team.
+Win bigger contracts.</h1>
+      <p data-es="Consultoría para pequeñas empresas listas para crecer.">Business consulting for small companies ready to grow.</p>
+      <a class="btn" href="#contact" data-es="Reserve una consulta gratis">Book a free consultation</a>
+    </div>
+    <svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMax slice" role="img" aria-label="City hall at dusk">
+      <defs>
+        <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#13274b"/><stop offset=".6" stop-color="#4b6796"/><stop offset="1" stop-color="#ecd3a0"/></linearGradient>
+        <linearGradient id="dome"><stop stop-color="#f0d48e"/><stop offset="1" stop-color="#a98238"/></linearGradient>
+        <linearGradient id="col"><stop stop-color="#fffdf6"/><stop offset=".5" stop-color="#e9e4d8"/><stop offset="1" stop-color="#a9afc0"/></linearGradient>
+        <g id="c"><rect x="-10" y="318" width="20" height="134" fill="url(#col)"/><path d="M-15 308h30v10h-30zM-15 452h30v10h-30z" fill="#f4f0e6"/></g>
+        <g id="w"><path d="M0 0h26v44H0z" fill="#ffd988"/><path d="M12 0h2v44h-2zM0 20h26v2H0z" fill="#8b7a5c"/><path d="M-4 44h34v5H-4z" fill="#fffaf0"/></g>
+        <g id="m"><circle cy="-46" r="7"/><path d="M-10-36q10-6 20 0l1 20H7L5 0H1L0-14-1 0h-4l-2-16h-4z"/></g>
+      </defs>
+      <path fill="url(#sky)" d="M0 0h800v600H0z"/>
+      <path fill="#8398bb" opacity=".6" d="M0 430h50v-70h46v40h40v-84h40v114h470v-96h44v50h40v-80h48v60h62v166H0z"/>
+      <!-- wings -->
+      <path fill="#ded9cd" d="M130 350h540v124H130z"/><path fill="#a9afc0" d="M560 350h110v124H560z"/>
+      <path fill="#f7f3e9" d="M120 338h560v14H120z"/>
+      <use href="#w" x="152" y="378"/><use href="#w" x="196" y="378"/><use href="#w" x="240" y="378"/>
+      <use href="#w" x="534" y="378"/><use href="#w" x="578" y="378"/><use href="#w" x="622" y="378"/>
+      <!-- dome -->
+      <path stroke="#f7f3e9" stroke-width="4" d="M400 44v70"/><path fill="#d9b25a" d="M402 46q18-8 34 2 12 6 24 0v24q-14 7-26 0-16-9-32 0z"/>
+      <path fill="#f7f3e9" d="M386 104h28v26h-28z"/>
+      <path fill="url(#dome)" d="M322 208q2-82 78-84 76 2 78 84z"/>
+      <path fill="none" stroke="#94702c" stroke-width="2" opacity=".6" d="M372 208q0-60 28-84 28 24 28 84M346 208q2-60 54-84 52 24 54 84"/>
+      <path fill="#e9e4d8" d="M316 206h168v52H316z"/><path fill="#a9afc0" d="M440 206h44v52h-44z"/>
+      <path fill="#ffd988" d="M334 218h14v30h-14zM362 218h14v30h-14zM393 218h14v30h-14zM424 218h14v30h-14zM452 218h14v30h-14z"/>
+      <!-- portico -->
+      <path fill="#fbf8f0" d="M272 290 400 240l128 50v18H272z"/><path fill="#c9c6c0" d="M306 286l94-36 94 36z"/>
+      <path fill="#33456a" d="M286 308h228v154H286z"/>
+      <path fill="#ffd988" d="M378 362h44v100h-44z"/><path fill="#8b6a30" d="M399 362h2v100h-2z"/>
+      <use href="#c" x="296"/><use href="#c" x="338"/><use href="#c" x="462"/><use href="#c" x="504"/>
+      <!-- steps -->
+      <path fill="#f4f0e6" d="M264 462h272v12H264z"/><path fill="#d8d3c7" d="M250 474h300v12H250z"/><path fill="#f4f0e6" d="M236 486h328v12H236z"/><path fill="#d8d3c7" d="M222 498h356v14H222z"/>
+      <!-- ground -->
+      <path fill="#2c4a4a" d="M0 474h222v38h356v-38h222v126H0z"/><path fill="#cfc6b2" d="M250 512h300l110 88H140z"/><path fill="#aaa493" d="M470 512h80l110 88H560z"/>
+      <!-- oaks -->
+      <g><path fill="#33291f" d="M72 420h16l6 82H64zM706 420h16l8 82h-32z"/>
+      <path fill="#1d3a3b" d="M-10 420q-6-50 36-58 14-42 62-30 44-10 54 32 34 14 18 52-20 26-62 14-34 20-62 2-34 10-46-12z"/><path fill="#3c6660" d="M0 392q4-26 32-26 14-36 56-24-30 8-34 34-34-6-54 16z"/>
+      <path fill="#1d3a3b" d="M632 422q-10-46 30-56 14-40 58-30 44-6 54 34 32 14 20 50-22 24-60 12-32 20-58 2-32 10-44-12z"/><path fill="#3c6660" d="M646 392q4-24 28-24 12-32 52-24-28 8-32 32-28-4-48 16z"/></g>
+      <!-- team -->
+      <g fill="#0e1d3a"><use href="#m" transform="translate(316 566) scale(1.25)"/><use href="#m" transform="translate(356 574) scale(1.35)"/><use href="#m" transform="translate(400 568) scale(1.3)"/><use href="#m" transform="translate(442 576) scale(1.35)"/><use href="#m" transform="translate(484 566) scale(1.25)"/></g>
+    </svg>
+  </div>
+  <div class="band"><div class="in two">
+    <div class="stackv">
+      <h2 data-es="Contratación y formación de equipos">Team building and hiring</h2>
+      <p class="soft" data-es="Defina a quién contratar, encuentre buenos candidatos y capacítelos hasta que den resultados.">Decide who to hire, find good candidates, and train them until they produce.</p>
+      <a href="#services" data-es="Vea el programa de 90 días">See the 90-day program</a>
+    </div>
+    <div class="stackv">
+      <h2 data-es="Contratos gubernamentales">Government contracts</h2>
+      <p class="soft" data-es="Regístrese, encuentre licitaciones a su medida y presente propuestas completas a ciudades y condados.">Get registered, find bids that fit your company, and submit complete packages to cities and counties.</p>
+      <a href="#services" data-es="Vea cómo le ayudamos a licitar">See how we help you bid</a>
+    </div>
+  </div></div>
+  <div class="band navy"><ul class="in facts">
+    <li><b data-es="4 años">4 years</b><span data-es="al frente de una agencia de seguros propia">owning and running an insurance agency</span></li>
+    <li><b data-es="Ciudades y condados">Cities and counties</b><span data-es="contratos ganados para una empresa familiar de jardinería en el sur de Texas">contracts won for a family landscaping company in South Texas</span></li>
+    <li><b data-es="Bilingüe">Bilingual</b><span data-es="servicio completo en español e inglés">full service in English and Spanish</span></li>
+  </ul></div>
+</section>
+
+<section id="p-services">
+  <div class="band"><div class="in">
+    <div class="stackv">
+      <h1 data-es="Contratación y formación de equipos">Team building and hiring</h1>
+      <p class="soft" data-es="Un programa de 90 días para dueños que necesitan buena gente y no tienen tiempo de buscarla y capacitarla solos.">A 90-day program for owners who need good people and don’t have time to find and train them alone.</p>
+    </div>
+    <ol class="steps">
+      <li><h3 data-es="Días 1 a 30: planear y reclutar">Days 1 to 30: plan and recruit</h3><p class="soft" data-es="Definimos el puesto, el pago y las metas. Escribimos los anuncios y empezamos a evaluar candidatos.">We define the role, pay and goals, write the job posts, and begin screening candidates.</p></li>
+      <li><h3 data-es="Días 31 a 60: contratar y capacitar">Days 31 to 60: hire and train</h3><p class="soft" data-es="Usted entrevista a los finalistas y decide. Nosotros preparamos la capacitación en ventas y procesos.">You interview the finalists and decide. We set up their sales and process training.</p></li>
+      <li><h3 data-es="Días 61 a 90: guiar hacia las metas">Days 61 to 90: coach to the numbers</h3><p class="soft" data-es="Revisiones semanales con cada persona nueva, con metas claras y un plan que usted puede continuar.">Weekly check-ins with each new hire, clear targets, and a routine you can keep running.</p></li>
+    </ol>
+  </div></div>
+  <div class="band tint"><div class="in two">
+    <div class="stackv">
+      <h2 data-es="Contratos gubernamentales">Government contracts</h2>
+      <p class="soft" data-es="Muchas empresas capaces nunca licitan por el papeleo. Nosotros nos encargamos del proceso para que usted se concentre en el trabajo.">Many capable companies never bid because of the paperwork. We handle the process so you can focus on the work.</p>
+      <p data-es="Usted fija sus precios, aprueba y firma cada propuesta. Ninguna empresa puede garantizar que se gane un contrato.">You set your prices, and you approve and sign every bid. No one can guarantee a contract award.</p>
+      <a class="btn" href="#contact" data-es="Hable de su próxima licitación">Talk about your next bid</a>
+    </div>
+    <ul class="lines">
+      <li><b data-es="Preparación para licitar">Bid readiness</b><span class="soft" data-es="Registro de proveedor, W-9, certificado de seguro, referencias y una carpeta reutilizable.">Vendor registration, W-9, insurance certificate, references and a reusable bid folder.</span></li>
+      <li><b data-es="Búsqueda de licitaciones">Bid search</b><span class="soft" data-es="Una lista de oportunidades abiertas que van con su oficio, tamaño y zona.">A list of open opportunities that match your trade, size and service area.</span></li>
+      <li><b data-es="Propuesta completa">Bid package</b><span class="soft" data-es="Revisión de requisitos, formularios, documentos adjuntos y fecha límite.">Requirements check, forms, attachments and deadline tracking.</span></li>
+    </ul>
+  </div></div>
+</section>
+
+<section id="p-process">
+  <div class="band"><div class="in">
+    <h1 data-es="Tres pasos, con un precio fijo desde el inicio">Three steps, with a flat price up front</h1>
+    <ol class="steps">
+      <li><h3 data-es="Llamada gratis de 20 minutos">Free 20-minute call</h3><p class="soft" data-es="Cuéntenos qué hace su empresa y qué la está frenando. Si no somos la opción correcta, se lo diremos.">Tell us what your company does and what is holding it back. If we’re not the right fit, we’ll say so.</p></li>
+      <li><h3 data-es="Plan por escrito">Written plan</h3><p class="soft" data-es="Recibe el alcance del trabajo, las fechas y un precio fijo antes de comprometerse.">You get the scope, the dates and a flat price before you commit to anything.</p></li>
+      <li><h3 data-es="Trabajo y seguimiento">Work and follow-through</h3><p class="soft" data-es="Hacemos el trabajo juntos y revisamos los resultados con usted con regularidad.">We do the work together and review the results with you regularly.</p></li>
+    </ol>
+  </div></div>
+  <div class="band navy"><div class="in two">
+    <h2 data-es="Qué tener a la mano para la primera llamada">What to have ready for the first call</h2>
+    <ul class="stackv">
+      <li data-es="Cuántas personas trabajan con usted hoy">How many people work with you today</li>
+      <li data-es="El puesto que necesita llenar o el tipo de contrato que busca">The role you need to fill, or the type of contract you want</li>
+      <li data-es="Su fecha límite, si tiene una">Your deadline, if you have one</li>
+    </ul>
+  </div></div>
+</section>
+
+<section id="p-about">
+  <div class="band"><div class="in bio">
+    <div class="photo"><b>K&amp;R</b><span data-es="Aquí va la foto de Raul">Raul’s headshot goes here</span></div>
+    <div class="stackv">
+      <h1 data-es="Experiencia dirigiendo un negocio, no solo dando consejos">Experience as an owner, not only an advisor</h1>
+      <p data-es="Soy Raul. Tuve y dirigí mi propia agencia de seguros durante cuatro años, y he reclutado, capacitado y guiado equipos de ventas.">I’m Raul. I owned and ran an insurance agency for four years, and I have recruited, trained and coached sales teams.</p>
+      <p data-es="Antes de eso ayudé a mi padre a construir una empresa de jardinería en el sur de Texas. Mi trabajo principal era ganar licitaciones y contratos con ciudades y condados, aunque también trabajé en el campo.">Before that, I helped my father build a landscaping company in South Texas. My main job was landing bids and contracts with cities and counties, though I worked in the field too.</p>
+      <p data-es="También operé equipo pesado para la ciudad de McAllen. Sé lo que es dirigir una oficina y lo que es hacer el trabajo.">I also operated heavy equipment for the City of McAllen. I know what it takes to run the office, and what it takes to do the work.</p>
+      <a class="btn" href="#contact" data-es="Hable con Raul">Talk with Raul</a>
+    </div>
+  </div></div>
+</section>
+
+<section id="p-contact">
+  <div class="band"><div class="in two">
+    <div class="stackv">
+      <h1 data-es="Reserve una consulta gratis">Book a free consultation</h1>
+      <p class="soft" data-es="Una llamada de 20 minutos, sin compromiso, en español o en inglés.">A 20-minute call with no obligation, in English or Spanish.</p>
+      <ul class="lines">
+        <li><b data-es="Teléfono">Phone</b><span class="soft" data-es="Por agregar">To be added</span></li>
+        <li><b data-es="Correo electrónico">Email</b><span class="soft" data-es="Por agregar">To be added</span></li>
+        <li><b data-es="Citas en línea">Online booking</b><span class="soft" data-es="Por agregar">To be added</span></li>
+      </ul>
+    </div>
+    <form id="form">
+      <label><span data-es="Nombre">Name</span><input id="f-name" autocomplete="name" required></label>
+      <label><span data-es="Empresa">Company</span><input id="f-company" autocomplete="organization"></label>
+      <label><span data-es="Teléfono o correo">Phone or email</span><input id="f-reach" required></label>
+      <label><span data-es="¿En qué le ayudamos?">What do you need help with?</span><select id="f-topic">
+        <option value="team" data-es="Contratar y formar un equipo">Hiring and building a team</option>
+        <option value="bids" data-es="Contratos gubernamentales">Government contracts</option>
+        <option value="other" data-es="Otra cosa">Something else</option></select></label>
+      <label><span data-es="Mensaje">Message</span><textarea id="f-msg" rows="4"></textarea></label>
+      <button class="btn" data-es="Enviar solicitud">Send request</button>
+      <p id="note" role="status" hidden data-es="Este es un borrador: el formulario aún no está conectado y no se envió nada.">This is a draft: the form isn’t connected yet, so nothing was sent.</p>
+    </form>
+  </div></div>
+</section>
+</main>
+
+<footer><div class="in">
+  <b>K&amp;R Consulting</b>
+  <span lang="es">Se habla español</span>
+  <p data-es="K&R Consulting es una empresa privada e independiente. No está afiliada a ninguna agencia gubernamental y no garantiza la adjudicación de contratos.">K&amp;R Consulting is a private, independent business. It is not affiliated with any government agency and does not guarantee contract awards.</p>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),pages=['home','services','process','about','contact'];
+const tr=[...document.querySelectorAll('[data-es]')].map(e=>[e,e.textContent,e.dataset.es]);
+let lang='en';
+const setLang=l=>{lang=l;document.documentElement.lang=l;tr.forEach(([e,en,es])=>e.textContent=l==='es'?es:en);
+  $('lang').textContent=l==='es'?'English':'Español';$('lang').lang=l==='es'?'en':'es';
+  try{localStorage.setItem('kr-lang',l)}catch{}};
+const show=()=>{const h=location.hash.slice(1),p=pages.includes(h)?h:'home';
+  pages.forEach(x=>$('p-'+x).hidden=x!==p);
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  scrollTo(0,0)};
+let saved='en';try{saved=localStorage.getItem('kr-lang')||'en'}catch{}
+$('lang').onclick=()=>setLang(lang==='es'?'en':'es');
+// TODO before launch: connect this form to an email or booking service.
+$('form').onsubmit=e=>{e.preventDefault();$('note').hidden=false};
+addEventListener('hashchange',show);
+if(saved==='es')setLang('es');
+show();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
